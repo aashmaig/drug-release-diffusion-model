@@ -6,6 +6,8 @@ The model started as an Excel spreadsheet. It worked, but changing anything abou
 
 ![Model vs. experimental data](model_vs_data.png)
 
+The model doesn't match the data well. The measured release is fast at the start and levels off around 0.019 mM within about 30 minutes, while the model starts slower and keeps rising past 0.04 mM. Two likely reasons: dye near the bead surface washes out right away (a burst release the model doesn't capture), and less dye was actually available to diffuse out than the starting concentration assumes. Fitting the diffusion coefficient and effective starting concentration to the data would be the next step.
+
 ## How it works
 
 Every 60 seconds, the model:
