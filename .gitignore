@@ -1,0 +1,12 @@
+# MATLAB autosave and backup files
+*.asv
+*.m~
+
+# Compiled and cache files
+*.mex*
+slprj/
+codegen/
+
+# OS files
+.DS_Store
+Thumbs.db
